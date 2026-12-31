@@ -1,0 +1,6 @@
+# Release metadata
+
+version = "0.1.0-draft"
+status = "pre-publication"
+scope = "starter files, tests, notebooks, approved sample data"
+solutions = "not included"
